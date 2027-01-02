@@ -7,10 +7,10 @@
 <meta name="description" content="Ride through Ram Prasad Satpathy’s portfolio. Explore his machine learning projects, published NLP work, data science internships and software development skills.">
 <meta name="theme-color" content="#33204e">
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-<link rel="preload" href="assets/unbounded-600.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/evening.png" as="image">
 <link rel="stylesheet" href="style.css">
 <script defer src="assets/three.min.js"></script>
+<script defer src="valley.js"></script>
 <script defer src="road.js"></script>
 <script defer src="portfolio.js"></script>
 </head>
@@ -41,7 +41,7 @@
 <p>Data Science <b>✦</b> Machine Learning <b>✦</b> Software</p>
 </div>
 <button id="start" aria-label="Play the full ride with ambient sound">
-<span class="startText">Play ride</span><span class="scrollLabel"><span class="mouse"></span> Scroll or play · 3 min</span>
+<span class="startText">Play ride</span><span class="scrollLabel"><span class="mouse"></span> Scroll or play · 5 min 20 s</span>
 </button>
 <div class="socials"><a aria-label="GitHub" href="https://github.com/ramprasadofficial" target="_blank" rel="noopener"><svg><use href="#gh"/></svg></a><a aria-label="LinkedIn" href="https://www.linkedin.com/in/ram-prasad-satpathy-20513136a/" target="_blank" rel="noopener"><svg><use href="#linkedin"/></svg></a><a aria-label="Email" href="mailto:ramprasadofficial06@gmail.com"><svg><use href="#mail"/></svg></a></div>
 </section>
@@ -57,7 +57,7 @@
 <section id="skills" class="chapter" aria-label="Skills" inert>
 <div class="sign"><div class="small" id="skillName">Skill zone</div><div id="story"></div><div id="skillCopy"></div><div id="dots"></div></div>
 <div id="steer"><button id="left" aria-label="Steer left">◀</button><span>Steer</span><button id="right" aria-label="Steer right">▶</button></div>
-<button id="skip" data-go="12">Skip to projects ↓</button>
+<button id="skip" data-go="14">Skip to projects ↓</button>
 </section>
 <section id="projects" class="chapter" aria-label="Projects" inert>
 <h2>Selected projects</h2>
@@ -66,31 +66,43 @@
 </section>
 <section id="contact" class="chapter" aria-label="Contact" inert>
 <div class="farewell">
-<h2>Let’s connect.</h2>
-<p>Paralakhemundi, Odisha, India</p>
+<button class="small addressLink" data-info="location" aria-label="See my full address in Paralakhemundi, Odisha">Paralakhemundi · Odisha, India ↗</button>
+<h2>Thank you for visiting.</h2>
+<form id="messageForm">
+<h3>Contact me</h3>
+<div class="fields"><label>Your name<input name="sender" required maxlength="75" autocomplete="name" placeholder="Name"></label>
+<label>Your email<input name="reply" required maxlength="150" autocomplete="email" type="email" placeholder="you@example.com"></label></div>
+<label>Message<textarea name="message" required maxlength="1000" rows="3" placeholder="What would you like to work on?"></textarea></label>
+<div class="sendRow"><button type="submit" class="solid">Open email draft ↗</button><button type="button" id="copyMessage">Copy message</button></div>
+<small id="delivery" role="status">Review and send the draft in your email app.</small>
+</form>
 <div class="email"><a href="mailto:ramprasadofficial06@gmail.com">ramprasadofficial06@gmail.com</a><button id="copyEmail" aria-label="Copy email"><svg><use href="#copy"/></svg></button></div>
 <a class="phone" href="tel:+916370409929">+91 63704 09929</a>
 <div class="actions"><a target="_blank" rel="noopener" href="https://github.com/ramprasadofficial"><svg><use href="#gh"/></svg> GitHub</a><a target="_blank" rel="noopener" href="https://www.linkedin.com/in/ram-prasad-satpathy-20513136a/"><svg><use href="#linkedin"/></svg> LinkedIn</a><a href="Ram-Prasad-Satpathy.pdf" target="_blank" rel="noopener">Résumé</a></div>
 </div>
 <div class="ending"><button id="again">Ride again</button><button data-info="credits">Credits</button></div>
 </section>
+<section id="personal" class="chapter" aria-label="My story" inert>
+<article><div class="small"></div><h2></h2><p></p></article>
+</section>
 <div id="caption" class="chapter" inert><div><span class="small"></span><h2></h2></div></div>
 <button id="insight" inert><span>+</span><strong></strong></button>
 </main>
 <div id="route">
+<button id="landmark" title="Jump to a scene" data-info="map"><svg><use href="#compass"/></svg><span></span></button>
 <button id="cruise" aria-pressed="false" title="Play or pause the ride (Space)"><i></i><span>Play ride</span></button>
-<small id="elapsed">0:00</small><div id="progress"><div id="trail"></div><div id="stations"></div><input type="range" min="0" max="180" value="0" step=".01" id="seek" aria-label="Ride position"></div>
+<small id="elapsed">0:00</small><div id="progress"><div id="trail"></div><div id="stations"></div><input type="range" min="0" max="320" value="0" step=".01" id="seek" aria-label="Ride position"></div>
 <button id="next" title="Next chapter" aria-label="Next chapter"><span>About</span><b>↓</b></button>
 </div>
-<div id="shade"></div>
+<div id="dissolve"></div><div id="shade"></div>
 <nav id="nav" aria-label="Destinations" inert>
 <div class="places">
 <button data-go="0"><svg><use href="#compass"/></svg>Home</button>
 <button data-go="1"><svg><use href="#tower"/></svg>About</button>
-<button data-go="12"><svg><use href="#statue"/></svg>Projects</button>
-<button data-go="13"><svg><use href="#atom"/></svg>Contact</button>
+<button data-go="14"><svg><use href="#statue"/></svg>Projects</button>
+<button data-go="24"><svg><use href="#atom"/></svg>Contact</button>
 </div>
-<div class="links"><button data-go="2">Skills</button><button data-go="7">Experience</button><a href="Ram-Prasad-Satpathy.pdf" target="_blank" rel="noopener">Résumé</a><button data-info="prefs">Controls</button></div>
+<div class="links"><button data-info="map">All scenes</button><button data-go="2">Skills</button><button data-go="7">Experience</button><button data-go="15">My story</button><a href="Ram-Prasad-Satpathy.pdf" target="_blank" rel="noopener">Résumé</a><button data-info="prefs">Controls</button></div>
 </nav>
 <div class="tools">
 <button id="menu" aria-expanded="false" aria-controls="nav"><i></i><span>menu</span></button>

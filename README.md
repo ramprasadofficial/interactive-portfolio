@@ -1,26 +1,29 @@
 # Ram Prasad Satpathy · Interactive portfolio
 
-Open **dist/index.html** in a modern browser or serve **dist** from a static web server. All graphics, fonts, code, music and the résumé are included. No build step is required.
+Open `dist/index.html` in a recent browser, or serve the `dist` folder from a static web server. The Vercel configuration at the repository root selects this folder. There is no build step. The standalone preview is for offline review and does not belong in the website folder.
 
-## Controls
+## Explore
 
-- Choose **Play ride** for a continuous three-minute tour at normal speed. Use the bottom play button or Space to pause and resume. Selecting a project or opening a panel pauses the journey until you close it.
-- Scroll, swipe vertically or use Up and Down to move along the route. Manual navigation takes over from autoplay. Drag the bottom slider to seek. Page Up and Page Down travel between landmarks. Home and End travel to the beginning and end.
-- During the scooter sequence use Left and Right, the on-screen controls or a sideways drag to steer. The gallery accepts horizontal drags and arrow keys.
-- Open the gold plus signs for more details, a time calculator, a binary search walkthrough, a classification threshold example and a word overlap calculator. The last two are educational demonstrations using examples in the browser. They do not send data to external services.
-- Press M for the landmark menu and S for ambient sound. The sun control opens lighting, weather, motion, volume and speed preferences. The music starts on Play ride unless muted. Manual scrolling is silent until you enable audio.
-- Direct links include `#about`, `#programming`, `#analytics`, `#machine-learning`, `#deployment`, `#collaboration`, `#education`, `#analytics-internship`, `#algorithms`, `#data-science`, `#publication`, `#projects` and `#contact`.
+- Select **Play ride** to take the full 5 minute 20 second tour with ambient music. Pause with Space or the bottom play control. Moving the wheel, dragging the timeline or swiping vertically takes over from autoplay.
+- Travel forward and back with up and down, and use Page Up and Page Down to travel between stops. Use Home or End to go to the opening or contact form.
+- Steer with left and right or a sideways drag on the scooter. Swipe sideways or use the arrow buttons in the project gallery. The compass opens a map of 25 destinations.
+- The rider takes off over the foothills, flies under the river bridge and lands by the cherry tree. Use the sun control to switch between **Follow the rider** and **Scenery only** after takeoff. The choice is saved on this device.
+- Choose **My story** from the menu to visit the four personal stops before the valley. The chess puzzle appears in **Hobbies** and again by the studio coffee table. **My home** and the contact section link to the full address.
+- Open a plus sign to explore projects, education, experience and interactive examples. The examples run locally. Opening a panel pauses the ride.
+- Press M for the menu and S for sound. The sun control changes lighting, weather, motion, speed and volume. Reduced motion is available. Devices without WebGL see a sequence of 44 still views of the same route with the rider.
+- The last scene includes a contact form. It validates the visitor’s details and opens a draft for the visitor to send through their email app. The copy option is an alternative. There is no email service or storage of submissions.
 
 ## Editing
 
-- **dist/index.html** contains contact details, navigation, icons and the main sections.
-- **dist/portfolio.js** contains the journey timeline, project and skill data, profile, demos and interactivity. Update the email in the avatar project and contact links together.
-- **dist/road.js** builds the rider, road, landmarks, flight and camera tracks in Three.js. WebGL is required for the full 3D experience. Devices without it receive a simplified illustrated fallback.
-- **dist/style.css** controls typography and responsive layouts. Replace **dist/Ram-Prasad-Satpathy.pdf** to update the résumé.
-- **dist/assets** includes the original ambient loop, generated illustrations, the locally hosted Three.js library and fonts with their licenses.
+- `dist/index.html` contains the introduction, contact links, résumé, controls and form.
+- `dist/portfolio.js` contains the route timing, scroll response, skills, experience, projects and examples.
+- `dist/road.js` contains the Three.js world, camera keyframes, lighting, scooter, rider, city, river gorge and flight.
+- `dist/valley.js` contains the statue detailing, balloon fleet, birds, cherry tree, bridge, garden and studio.
+- `dist/style.css` controls the layout. All assets including the fonts, audio, Three.js, fallback views and licenses are local.
+- Links can start the ride at `#about`, `#programming`, `#education`, `#data-science`, `#statue`, `#sky`, `#projects`, `#flight`, `#atomium`, `#aspiration`, `#location`, `#tree`, `#bridge`, `#garden`, `#cottage`, `#studio` or `#contact`.
 
-## Sharing
+## Credits and privacy
 
-The PDF and contact panel include a phone number, email address and location. Review them before making the portfolio public. External project and social links require an internet connection.
+The illustrated journey takes inspiration from Sébastien Lempens’ portfolio. The locations, rider and studio are imaginary and do not represent the physical locations of Ram’s education or internships. The sky and project illustrations use OpenAI image generation. The ambient track was made using Sound. The software includes Three.js under the MIT license and Outfit and Unbounded under the SIL Open Font License.
 
-The route is inspired by Sébastien Lempens’ interactive portfolio. The journey, locations, rider and project covers are illustrative. Locations in the scenery do not represent the physical locations of Ram’s internships or university. The sky and cover illustrations were made with OpenAI image generation and the soundtrack with Sound. Three.js uses the MIT license. Outfit and Unbounded use the SIL Open Font License.
+The portfolio includes a personal phone number, email, résumé and full home address with landmark and PIN. Anyone with the site, source or offline preview can read these details. External project links require an internet connection.
